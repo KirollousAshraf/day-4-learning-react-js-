@@ -137,3 +137,144 @@ input[type="checkbox"] {
   font-weight: 700;
   padding: 3.2rem 0;
 }
+
+
+/* ===== MEDIUM SCREENS (tablets, ≤ 1024px) ===== */
+@media screen and (max-width: 1024px) {
+  h1 {
+    font-size: 5rem;
+    word-spacing: 15px;
+    letter-spacing: -3px;
+  }
+
+  .list ul {
+    width: 90%;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  }
+
+  .app {
+    height: auto;
+    min-height: 100vh;
+  }
+}
+
+/* ===== SMALL SCREENS (phones, ≤ 600px) ===== */
+@media screen and (max-width: 600px) {
+  html {
+    font-size: 50%;
+  }
+
+  h1 {
+    font-size: 3.5rem;
+    word-spacing: 8px;
+    letter-spacing: -2px;
+    padding: 1.6rem 0;
+  }
+
+  .add-form {
+    flex-direction: column;
+    padding: 2rem 1.6rem;
+    gap: 1.2rem;
+  }
+
+  .add-form h3 {
+    margin-right: 0;
+    text-align: center;
+  }
+
+  button,
+  select,
+  input {
+    width: 100%;
+    text-align: center;
+    padding: 1rem 2rem;
+  }
+
+  .list {
+    padding: 2.4rem 1rem;
+    gap: 2rem;
+  }
+
+  .list ul {
+    width: 95%;
+    grid-template-columns: 1fr;
+    overflow: visible;
+  }
+
+  .list li {
+    background-color: rgba(255, 235, 179, 0.08);
+    padding: 0.8rem 1.2rem;
+    border-radius: 0.8rem;
+  }
+
+  .actions {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0.8rem;
+  }
+
+  .actions button,
+  .list select {
+    margin: 0;
+    width: auto;
+  }
+
+  .stats {
+    padding: 2rem 1.6rem;
+    font-size: 1.6rem;
+  }
+
+  /* Bigger tap targets for touch screens */
+  input[type="checkbox"] {
+    height: 2.6rem;
+    width: 2.6rem;
+  }
+
+  .list li button {
+    font-size: 2.2rem;
+    padding: 1rem;
+  }
+}
+
+/* ===== VERY SMALL SCREENS (≤ 380px) ===== */
+@media screen and (max-width: 380px) {
+  html {
+    font-size: 43%;
+  }
+
+  h1 {
+    font-size: 3rem;
+    letter-spacing: -1px;
+  }
+
+  .add-form {
+    padding: 1.6rem 1.2rem;
+  }
+}
+
+/* ===== LANDSCAPE PHONES (short height) ===== */
+@media screen and (max-height: 500px) and (orientation: landscape) {
+  .app {
+    height: auto;
+  }
+
+  h1 {
+    font-size: 3.5rem;
+    padding: 1rem 0;
+  }
+
+  .add-form {
+    padding: 1.2rem 1.6rem;
+    flex-direction: row;
+    flex-wrap: wrap;
+  }
+
+  .list {
+    padding: 1.6rem 1rem;
+  }
+
+  .stats {
+    padding: 1.6rem 0;
+  }
+}
